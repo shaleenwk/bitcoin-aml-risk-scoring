@@ -2,7 +2,7 @@
 
 An end-to-end financial forensics and risk-scoring pipeline built on the **Elliptic Bitcoin Dataset** (203,769 transactions and 234,355 payment flows across 49 time steps). This project combines graph network visualization with a leakage-free weighted composite risk-scoring methodology to identify and prioritize potentially illicit Bitcoin transactions.
 
-**[Explore the Interactive Bitcoin Transaction Network](https://<your-username>.github.io/bitcoin-aml-risk-scoring/)**
+**[Explore the Interactive Bitcoin Transaction Network](https://<shaleenwk>.github.io/bitcoin-aml-risk-scoring/)**
 
 ## Key Features
 - **Transaction Graph Exploration:** Built an interactive directed transaction network using `pyvis` to visualize fund flows between licit, illicit, and unknown entities.
